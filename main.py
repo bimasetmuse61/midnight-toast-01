@@ -22,7 +22,7 @@ RECIPE = (
     "into the crumb. Stir 1 teaspoon soy sauce with 1 teaspoon\n"
     "sugar, drizzle it over the butter, and slide the toast under\n"
     "a hot grill for 30 seconds. The soy and sugar bubble into a\n"
-    "salty-sweet caramel lacquer, the edges turn crisp and glassy,\n"
+    "golden, salty-sweet caramel lacquer, the edges turn crisp and glassy,\n"
     "crackling as they cool, and the middle stays soft and buttery.\n"
     "Sweet, salty, crunchy, melty -- midnight's best two-minute\n"
     "secret. Eat it hot, with your fingers, over the sink."
